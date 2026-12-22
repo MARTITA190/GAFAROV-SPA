@@ -1,0 +1,51 @@
+ ✓ src/domain/persistencia.test.js > clave propia > usa una única clave estable «gafarov_spa» y no toca otras claves
+ ✓ src/domain/persistencia.test.js > clave propia > la instantánea tiene schemaVersion, revision, entidades, eventos y comandos
+ ✓ src/domain/persistencia.test.js > borrador dentro de la misma clave > guardar el dominio conserva el borrador; el borrador no cambia la revisión ni ocupa lugar
+ ✓ src/domain/persistencia.test.js > borrador dentro de la misma clave > si setItem falla, quedan el estado anterior, el borrador y el mismo id para reintentar una sola vez
+ ✓ src/domain/persistencia.test.js > borrador dentro de la misma clave > con una copia dañada no escribe el borrador
+ ✓ src/domain/persistencia.test.js > migración y restauración > una copia v1 guardada en la clave se migra al cargar, validada antes de reemplazar, sin re-sembrar
+ ✓ src/domain/persistencia.test.js > migración y restauración > una copia v1 inválida guardada no se migra, no se reemplaza y no se re-siembra
+ ✓ src/domain/persistencia.test.js > migración y restauración > restaurar reemplaza solo la clave propia
+ ✓ src/domain/persistencia.test.js > reinicio > borra solo la clave propia y la próxima carga vuelve a la semilla
+ ✓ src/domain/trazabilidad.test.js > semilla con antecedentes > la semilla fija coincide con lo que explican sus 5 comandos aplicados
+ ✓ src/domain/trazabilidad.test.js > semilla con antecedentes > se carga tal cual, sin reejecutar comandos: mismos instantes, correlativos y cupos
+ ✓ src/domain/trazabilidad.test.js > semilla con antecedentes > cada comando guarda id, tipo, entidad, actor, instante, revisión esperada y datos
+ ✓ src/domain/trazabilidad.test.js > semilla con antecedentes > cada evento guarda comando origen, estado anterior y nuevo, efecto y motivo
+ ✓ src/domain/trazabilidad.test.js > semilla con antecedentes > las dos propuestas sembradas no tienen efectos confirmados y usan dos actores distintos
+ ✓ src/domain/trazabilidad.test.js > precios > se congelan al confirmar; las inscripciones nuevas usan el catálogo vigente
+ ✓ src/domain/trazabilidad.test.js > archivo > excluye de listas y contadores, conserva el registro y sus referencias
+ ✓ src/domain/trazabilidad.test.js > conciliación de comandos y eventos > la semilla concilia: 5 aplicados con evento, 1 rechazado sin evento, revisiones consecutivas
+ ✓ src/domain/trazabilidad.test.js > conciliación de comandos y eventos > si falta un evento, la diferencia se informa en vez de ocultarse
+ ✓ src/domain/dominio.test.js > semilla > tiene 6 comandos: 5 aplicados con revisiones consecutivas y 1 rechazado sin evento
+ ✓ src/domain/dominio.test.js > semilla > se carga solo si no existe la clave propia y no vuelve a ejecutar antecedentes
+ ✓ src/domain/dominio.test.js > lista de espera > caso de aceptación: con 3 en Tradiciones rusas sábado tarde, la siguiente queda en el puesto 4
+ ✓ src/domain/dominio.test.js > lista de espera > compara emails sin espacios en los extremos ni mayúsculas
+ ✓ src/domain/dominio.test.js > lista de espera > el mismo email sí puede anotarse en otra franja
+ ✓ src/domain/dominio.test.js > lista de espera > al llegar a 10 la combinación se cierra con «Lista completa»
+ ✓ src/domain/dominio.test.js > lista de espera > el ritual para dos no usa sector; los demás lo exigen
+ ✓ src/domain/dominio.test.js > lista de espera > congela el precio al confirmar
+ ✓ src/domain/dominio.test.js > Espera de ritual por franja (colas independientes) > con dos personas en A y ninguna en B, una nueva en B recibe posición 1; su reintento no agrega a nadie ni altera A
+ ✓ src/domain/dominio.test.js > comandos > mismo id y mismos datos: un solo efecto y el mismo resultado
+ ✓ src/domain/dominio.test.js > comandos > mismo id con otros datos se rechaza sin tocar el estado
+ ✓ src/domain/dominio.test.js > comandos > revisión esperada anterior: conflicto explícito y ninguna escritura; al revisar de nuevo se puede confirmar
+ ✓ src/domain/dominio.test.js > comandos > la propuesta aprobada mueve a la cola de destino como ajuste vinculado, sin renumerar ids ni reescribir antecedentes
+ ✓ src/domain/dominio.test.js > comandos > quien crea la propuesta no puede decidirla
+ ✓ src/domain/dominio.test.js > comandos > archivar saca de la lista activa, conserva el registro y no renumera
+ ✓ src/domain/dominio.test.js > persistencia > si falla el adaptador antes del commit, el estado anterior queda intacto; reintentar guarda una sola operación
+ ✓ src/domain/dominio.test.js > persistencia > migra una copia v1 válida conservando ids y cantidades
+ ✓ src/domain/dominio.test.js > persistencia > una copia con referencia inexistente, truncada o con ids duplicados se rechaza y no toca el estado previo
+ ✓ src/domain/dominio.test.js > persistencia > una copia guardada corrupta no se re-siembra sola
+ ✓ src/domain/dominio.test.js > reloj y límites > la franja de hoy sigue vigente hasta las 22:00 inclusive (hora de Buenos Aires)
+ ✓ src/domain/dominio.test.js > reloj y límites > indicadores sin denominador muestran «Sin datos», no 0
+ ✓ src/domain/dominio.test.js > conciliación > los totales reconstruidos desde eventos coinciden con ficha y exportación
+ ✓ src/domain/dominio.test.js > conciliación > una copia migrada desde v1 documenta la diferencia en vez de mostrar cero
+ ✓ src/domain/cambios.test.js > cambiar una inscripción de cola > entra última en la cola de destino; ambas colas conservan el orden y nadie cambia de id
+ ✓ src/domain/cambios.test.js > cambiar una inscripción de cola > conserva antecedentes: los eventos previos quedan iguales y el ajuste apunta a su propuesta
+ ✓ src/domain/cambios.test.js > cambiar una inscripción de cola > si la cola de destino está llena, se rechaza y no se escribe nada
+ ✓ src/domain/cambios.test.js > cambiar una inscripción de cola > si el email ya está en la cola de destino, se rechaza
+ ✓ src/domain/cambios.test.js > cambiar una inscripción de cola > si la inscripción cambió desde la propuesta, aprobarla da conflicto y no escribe
+ ✓ src/domain/cambios.test.js > cambiar una inscripción de cola > una corrección sin cambio de franja mantiene la posición
+ ✓ src/domain/propuestas.test.js > propuestas pendientes y rechazadas no alteran las colas > la semilla ya tiene una pendiente y una rechazada sin efecto en las colas
+ ✓ src/domain/propuestas.test.js > propuestas pendientes y rechazadas no alteran las colas > crear una propuesta de cambio de franja y después rechazarla deja colas e inscripciones idénticas
+ ✓ src/domain/propuestas.test.js > el historial conserva los valores anteriores > al aprobar un cambio, los eventos previos no cambian y el ajuste guarda el valor anterior y el nuevo
+ ✓ src/domain/propuestas.test.js > el historial conserva los valores anteriores > una propuesta ya decidida no se puede volver a decidir ni cambiar

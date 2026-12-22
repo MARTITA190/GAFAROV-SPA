@@ -1,0 +1,66 @@
+PASA · Semilla cargada solo con la clave propia
+PASA · Grilla inicial Tradiciones rusas · sábado · Sábado tarde  3 de 10 en espera  Anotarme
+PASA · Teclado: llega al botón Anotarme de Tradiciones rusas · sábado · 21 tabulaciones; foco visible: true
+PASA · Teclado: el foco pasa al sector
+PASA · Teclado: Enter abre la revisión
+PASA · Revisión: el contador no cambia antes de confirmar
+PASA · Teclado: el foco llega a Confirmar
+PASA · Criterio 1: «Estás en el puesto 4 de la lista»
+PASA · Criterio 2: la grilla sube a 4 al confirmar
+PASA · Criterio 2: sigue en 4 al recargar
+PASA · Criterio 3: email repetido con mayúsculas y espacios se rechaza · Este email ya está anotado en Tradiciones rusas · Sábado tarde.
+PASA · Criterio 3: lo escrito se conserva
+PASA · Criterio 4: el sector desaparece con Masaje para dos y vuelve al cambiar · vuelve vacío: true
+PASA · Criterio 8: doble clic en Confirmar crea una sola inscripción · 6 → 7 inscripciones
+PASA · Criterio 10: con setItem fallando no se guarda nada · No se guardó
+PASA · Criterio 10: la grilla no cambia tras el fallo
+PASA · Criterio 10: queda en la revisión con los datos
+PASA · Criterio 10: reintentar mientras sigue fallando tampoco escribe
+PASA · Criterio 10: el reintento guarda una sola vez
+PASA · Criterio 9: revisión desactualizada da aviso explícito y bloquea Confirmar
+PASA · Criterio 9: con la revisión desactualizada no se escribe nada
+PASA · Criterio 9: tras volver a revisar se confirma con la posición actualizada · pestaña 2: puesto 1; pestaña 1: previsto 2, confirmado 2
+PASA · Criterio 5: a las 10 muestra «Lista completa» y bloquea · Sábado tarde  Lista completa  Sin lugar · selector: true Sábado tarde · Lista completa
+PASA · Criterio 11: el ajuste queda vinculado a su propuesta con antes y después
+PASA · Criterio 11: el evento de alta original sigue intacto
+PASA · Criterio 12: conciliación desde eventos coincide con ficha y exportación · Ficha: 16 en espera, USD 1.530 de referencia congelado. Eventos: 16 en espera, USD 1.530. / Comandos: 17 aplicados y 1 rechazado(s), con 18 eventos. Cada aplicado tiene su evento y ningún rechazado tiene eventos; revisiones consecutivas. / Con los filtros actuales: exportación 16 fila(s) activas, ficha 16. Coinciden. / Lista	Ficha	Eventos	Exportación	Estado
+INFO · Indicadores en ese momento de la prueba: Indicadores | Calculados desde los registros. Sin denominador se muestra «Sin datos». | Listas con gente en espera | 6 | Promedio de personas por lista con gente | 2,7 | Ocupación de esas listas | 26,7 % | Propuestas aprobadas sobre decididas | 50 %
+PASA · Criterio 10: copia inválida (v2-truncada) se rechaza sin restaurar nada ·  La copia está truncada o no es JSON válido.
+PASA · Criterio 10: copia inválida (v1-referencia-inexistente) se rechaza sin restaurar nada ·  INS-0001 apunta a una franja inexistente (FRA-LUN).
+PASA · Criterio 10: copia inválida (v2-ids-duplicados) se rechaza sin restaurar nada ·  Ids duplicados en inscripciones: INS-0001. PROP-0002 apunta a una inscripción inexistente (INS-0002).
+PASA · Criterio 10: copia inválida (desconocida) se rechaza sin restaurar nada ·  Versión de esquema desconocida: 9.
+PASA · Criterio 10: restaurar pide confirmación antes de escribir ·  Revisión 1, 5 inscripciones, migrada de v1. Reemplaza el estado actual (revisión 17, 16 inscripciones). Cancelar Sí, restaurar
+PASA · Criterio 10: migración v1 → v2 conserva ids y cantidades
+PASA · Criterio 12: tras migrar v1 la diferencia se documenta, no se muestra cero
+PASA · Criterio 12: sin datos aplicables muestra «Sin datos», no 0 % ni promedio 0 · Listas con gente en espera: 0 · Promedio de personas por lista con gente: Sin datos · Ocupación de esas listas: Sin datos · Propuestas aprobadas sobre decididas: Sin datos
+PASA · Copia guardada dañada: muestra el error y no re-siembra
+PASA · Reiniciar pide confirmación y no borra antes
+PASA · Reiniciar borra solo «gafarov_spa» y vuelve la semilla · {"claves":["gafarov_spa","otra-app"],"otra":"no tocar","rev":5}
+INFO · Ancho de página a 360 px: {"inicio":360,"revision":360,"confirmacion":360,"panel":360,"error":360}
+PASA · Criterio 6: ninguna vista supera 360 px
+PASA · Consola sin errores ni advertencias · 0 mensaje(s) en consola durante toda la prueba
+PASA · Fallo de guardado, intento 1: lo guardado no cambia
+PASA · Fallo de guardado, intento 1: ninguna cola ni posición cambia · {"RIT-04/FRA-SAB":["INS-0001","INS-0002","INS-0004"],"RIT-02/FRA-JUE":["INS-0003"],"RIT-05/FRA-DOM":["INS-0005"]}
+PASA · Fallo de guardado, intento 1: la grilla no cambia
+PASA · Fallo de guardado, intento 1: sigue en la revisión con el mismo puesto previsto · puesto previsto 4
+PASA · Fallo de guardado, intento 2: lo guardado no cambia
+PASA · Fallo de guardado, intento 2: ninguna cola ni posición cambia · {"RIT-04/FRA-SAB":["INS-0001","INS-0002","INS-0004"],"RIT-02/FRA-JUE":["INS-0003"],"RIT-05/FRA-DOM":["INS-0005"]}
+PASA · Fallo de guardado, intento 2: la grilla no cambia
+PASA · Fallo de guardado, intento 2: sigue en la revisión con el mismo puesto previsto · puesto previsto 4
+PASA · Fallo de guardado: el aviso explica que no se cambió nada · No se guardó No pudimos guardar en este navegador. No se cambió nada: tus datos siguen en el formulario y podés reintentar. Reintentar
+PASA · Fallo de guardado: tras recargar, el estado sigue igual
+PASA · Fallo de guardado: el borrador sigue con los datos
+PASA · Con el guardado restablecido se confirma una sola vez en el puesto previsto · puesto 4
+PASA · Revisión obsoleta: avisa sola que la lista cambió
+PASA · Revisión obsoleta: Confirmar queda deshabilitado
+PASA · Revisión obsoleta: el puesto previsto no cambia solo · sigue en 5
+PASA · Revisión obsoleta: intentar confirmar no escribe nada
+PASA · Al actualizar: el puesto previsto se recalcula y Confirmar se habilita · 5 → 6
+PASA · Tras volver a revisar se confirma en el puesto actualizado · puesto 6
+PASA · Carrera: la pestaña no se enteró y Confirmar sigue habilitado
+PASA · Carrera: al confirmar, el motor rechaza por revisión vieja y no escribe
+PASA · Carrera: aparece el aviso y Confirmar se deshabilita
+PASA · Carrera: tras actualizar se confirma en el puesto correcto · 7 → 8, confirmado 8
+PASA · Sin duplicados: cada email aparece una vez
+PASA · Ancho a 360 px
+PASA · Consola sin errores ni advertencias
